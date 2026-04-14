@@ -3,3 +3,9 @@ __pycache__/
 .env
 venv/
 .idea/
+*.tar.gz
+*.zip
+*.tar
+*.gz
+data/
+datasets/
